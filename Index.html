@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Memilih Hairstyle</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 680px;
+            width: 100%;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 30px;
+            animation: fadeIn 0.6s ease-in;
+        }
+
+        .profile-img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 50px;
+            border: 5px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        .profile h1 {
+            color: white;
+            font-size: 32px;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .profile p {
+            color: rgba(255,255,255,0.9);
+            font-size: 16px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-item {
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            text-decoration: none;
+            color: #333;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            animation: slideUp 0.6s ease-in;
+            animation-fill-mode: both;
+        }
+
+        .link-item:nth-child(1) { animation-delay: 0.1s; }
+        .link-item:nth-child(2) { animation-delay: 0.2s; }
+        .link-item:nth-child(3) { animation-delay: 0.3s; }
+        .link-item:nth-child(4) { animation-delay: 0.4s; }
+        .link-item:nth-child(5) { animation-delay: 0.5s; }
+
+        .link-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+
+        .link-content {
+            flex: 1;
+        }
+
+        .link-title {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .link-desc {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .link-icon {
+            font-size: 24px;
+            margin-left: 15px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .profile h1 {
+                font-size: 26px;
+            }
+            
+            .link-item {
+                padding: 16px;
+            }
+            
+            .link-title {
+                font-size: 16px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <div class="profile-img">✂️</div>
+            <h1>Memilih Hairstyle</h1>
+            <p>Temukan gaya rambut modern yang cocok untuk Anda</p>
+        </div>
+
+        <div class="links">
+            <a href="#" class="link-item">
+                <div class="link-content">
+                    <div class="link-title">Undercut Modern</div>
+                    <div class="link-desc">Gaya rambut jaman modern yang trendi</div>
+                </div>
+                <div class="link-icon">→</div>
+            </a>
+
+            <a href="#" class="link-item">
+                <div class="link-content">
+                    <div class="link-title">Fade Haircut</div>
+                    <div class="link-desc">Gaya rambut jaman modern yang klasik</div>
+                </div>
+                <div class="link-icon">→</div>
+            </a>
+
+            <a href="#" class="link-item">
+                <div class="link-content">
+                    <div class="link-title">Textured Crop</div>
+                    <div class="link-desc">Gaya rambut jaman modern yang stylish</div>
+                </div>
+                <div class="link-icon">→</div>
+            </a>
+
+            <a href="#" class="link-item">
+                <div class="link-content">
+                    <div class="link-title">Pompadour</div>
+                    <div class="link-desc">Gaya rambut jaman modern yang elegan</div>
+                </div>
+                <div class="link-icon">→</div>
+            </a>
+
+            <a href="#" class="link-item">
+                <div class="link-content">
+                    <div class="link-title">Quiff Style</div>
+                    <div class="link-desc">Gaya rambut jaman modern yang chic</div>
+                </div>
+                <div class="link-icon">→</div>
+            </a>
+        </div>
+    </div>
+</body>
+  </html>
